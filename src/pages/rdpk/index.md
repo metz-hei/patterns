@@ -351,7 +351,12 @@ Bank PSB PJSC
 
 ![05.09.2026, Договор № 1234 от 05.09.2026](./dates-dd-mm-yyyy.png)
 
-Источник: [Контур.Гайды, «Поле с датой»](https://guides.kontur.ru/components/input-fields/calendar/): «Используйте поле с датой, когда нужно ввести дату в формате ДД.ММ.ГГГГ». [Контур.Гайды, «Экранная типографика»](https://guides.kontur.ru/principles/text/typography/) — моноширинные цифры в таблицах. [Ильяхов, «Срок оплаченного тарифа»](https://bureau.ru/soviet/20220501/) — бухгалтерам удобнее цифровой формат. [ГОСТ Р 7.0.97-2016](https://www.regberry.ru/news/pravilnoe-oformlenie-dat-v-dokumentah-2020-goda) — дата цифрами через точку.
+Источники:
+
+- [Контур.Гайды, «Поле с датой»](https://guides.kontur.ru/components/input-fields/calendar/) — используйте поле с датой, когда нужно ввести дату в формате ДД.ММ.ГГГГ.
+- [Контур.Гайды, «Экранная типографика»](https://guides.kontur.ru/principles/text/typography/) — моноширинные цифры в таблицах.
+- [Ильяхов, «Срок оплаченного тарифа»](https://bureau.ru/soviet/20220501/) — бухгалтерам удобнее цифровой формат.
+- [ГОСТ Р 7.0.97-2016](https://www.regberry.ru/news/pravilnoe-oformlenie-dat-v-dokumentah-2020-goda) — дата цифрами через точку.
 
 ### Время
 
